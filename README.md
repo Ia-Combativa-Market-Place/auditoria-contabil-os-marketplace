@@ -56,7 +56,7 @@ Este é um plugin de **contabilidade** — para contador e escritório contábil
 2. Vá em **Settings → Plugins → aba Pessoal → "+" → Uploads locais**
 3. Cole a URL deste repositório:
    ```
-   https://github.com/sbroggioadv/auditoria-contabil-os-marketplace
+   https://github.com/Ia-Combativa-Market-Place/auditoria-contabil-os-marketplace
    ```
 4. Sincronize e instale o plugin **auditoria-contabil-os**
 5. Em qualquer sessão, rode `/start-auditoria-contabil` para configurar seu escritório contábil
